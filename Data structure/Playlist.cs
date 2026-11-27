@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace music_player_project.Data_structure
 {
-    internal class Class1
+    internal class Playlist
     {
     }
 }
