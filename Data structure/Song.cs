@@ -8,6 +8,7 @@ namespace music_player_project.Data_structure
 {
     internal class Song
     {
+        public DateTime addedtime { get; private set; }
         public string Title { get; set; }
         public string Artist { get; set; }
         public string Duration { get; set; }
@@ -15,6 +16,7 @@ namespace music_player_project.Data_structure
 
         public Song (string title, string artist, string duration, string filePath)
         {
+            addedtime = DateTime.Now;
             Title = title;
             Artist = artist;
             Duration = duration;
